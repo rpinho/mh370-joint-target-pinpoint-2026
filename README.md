@@ -1,5 +1,7 @@
 # MH370 Joint Target Pinpointing Map (Pixel-Level Bayesian Synthesis)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25167714.svg)](https://doi.org/10.5281/zenodo.25167714)
+
 > **SOCIAL EMBARGO: no X/social until Ricardo's green light.**
 
 ## Overview
@@ -44,6 +46,23 @@ See [FREEZE.md](FREEZE.md), [ASSUMPTIONS.md](ASSUMPTIONS.md), [RESULTS.md](RESUL
 
 ## Authorship & AI-Assistance Disclosure
 Directed by **Ricardo Pinho** (ORCID: [0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599)). Analysis, code implementation, pre-unblinding control verification, and independent blind `CLEAN_ROOM` refereeing were performed with AI agent assistance. All reported numbers and tables were reproduced bit-for-bit from a fresh clone by the blind referee. AI systems are not listed as authors. This work has not undergone external journal peer review.
+
+## Citation
+If you use this code, data provenance, or analysis, please cite:
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25167714](https://doi.org/10.5281/zenodo.25167714)
+- **Concept DOI (all versions):** [10.5281/zenodo.25167713](https://doi.org/10.5281/zenodo.25167713)
+
+```bibtex
+@software{pinho_2026_mh370_joint_target_pinpoint,
+  author       = {Pinho, Ricardo},
+  title        = {{MH370 Joint Target Pinpointing Map: Pixel-Level Bayesian Fusion of Seven Physical, Oceanographic, Geochemical, Acoustic-Search, and Bathymetric Constraints}},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25167714},
+  url          = {https://doi.org/10.5281/zenodo.25167714}
+}
+```
 
 ## License
 Released under [CC-BY-4.0](LICENSE).
