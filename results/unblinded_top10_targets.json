@@ -1,0 +1,439 @@
+{
+  "social_embargo": "SOCIAL EMBARGO: no X/social until Ricardo's green light",
+  "elapsed_sec": 42.3,
+  "peak_rss_mib": 337.41,
+  "arc7_polyline_max_err_km": 0.2419,
+  "arc7_spherical_vs_wgs84_km": 10.891,
+  "corridor_cells": 5669,
+  "corridor_total_area_km2": 135647.4,
+  "armada_on_station_fixes": {
+    "Phase_1_Armada_78_06": 60,
+    "Phase_2_Armada_78_06": 357,
+    "Phase_3_Armada_86_05": 458,
+    "Phase_4_Armada_86_05": 344
+  },
+  "band_coverage_stats": {
+    "S32_33": {
+      "corridor_area_km2": 18575.7,
+      "mosaic_imaged_km2": 909.5,
+      "mosaic_unimaged_km2": 17666.3,
+      "oi2018_km2": 15078.0,
+      "oi2526_km2": 0.0,
+      "steep_ge15_km2": 1453.9,
+      "mean_survival_ind": 0.372
+    },
+    "S33_34": {
+      "corridor_area_km2": 19045.2,
+      "mosaic_imaged_km2": 6151.7,
+      "mosaic_unimaged_km2": 12893.6,
+      "oi2018_km2": 15557.1,
+      "oi2526_km2": 56.7,
+      "steep_ge15_km2": 537.1,
+      "mean_survival_ind": 0.2942
+    },
+    "S34_35": {
+      "corridor_area_km2": 19419.1,
+      "mosaic_imaged_km2": 8064.8,
+      "mosaic_unimaged_km2": 11354.3,
+      "oi2018_km2": 16367.9,
+      "oi2526_km2": 3166.5,
+      "steep_ge15_km2": 1173.6,
+      "mean_survival_ind": 0.2416
+    },
+    "S35_36": {
+      "corridor_area_km2": 19661.7,
+      "mosaic_imaged_km2": 12461.1,
+      "mosaic_unimaged_km2": 7200.6,
+      "oi2018_km2": 9535.8,
+      "oi2526_km2": 3333.9,
+      "steep_ge15_km2": 805.2,
+      "mean_survival_ind": 0.2525
+    },
+    "S36_37": {
+      "corridor_area_km2": 19832.0,
+      "mosaic_imaged_km2": 18158.5,
+      "mosaic_unimaged_km2": 1673.5,
+      "oi2018_km2": 0.0,
+      "oi2526_km2": 0.0,
+      "steep_ge15_km2": 475.1,
+      "mean_survival_ind": 0.2297
+    },
+    "S37_38": {
+      "corridor_area_km2": 19939.3,
+      "mosaic_imaged_km2": 18494.8,
+      "mosaic_unimaged_km2": 1444.6,
+      "oi2018_km2": 0.0,
+      "oi2526_km2": 0.0,
+      "steep_ge15_km2": 833.7,
+      "mean_survival_ind": 0.2405
+    },
+    "S38_39": {
+      "corridor_area_km2": 19890.5,
+      "mosaic_imaged_km2": 18552.4,
+      "mosaic_unimaged_km2": 1338.1,
+      "oi2018_km2": 0.0,
+      "oi2526_km2": 0.0,
+      "steep_ge15_km2": 694.0,
+      "mean_survival_ind": 0.2287
+    }
+  },
+  "band_posteriors": {
+    "S32_33": {
+      "model_a_share": 0.1215,
+      "model_b_share": 0.2152,
+      "model_c_loo_mean_share": 0.2431
+    },
+    "S33_34": {
+      "model_a_share": 0.2281,
+      "model_b_share": 0.1794,
+      "model_c_loo_mean_share": 0.1623
+    },
+    "S34_35": {
+      "model_a_share": 0.2938,
+      "model_b_share": 0.2435,
+      "model_c_loo_mean_share": 0.2053
+    },
+    "S35_36": {
+      "model_a_share": 0.2705,
+      "model_b_share": 0.2287,
+      "model_c_loo_mean_share": 0.2041
+    },
+    "S36_37": {
+      "model_a_share": 0.0306,
+      "model_b_share": 0.0504,
+      "model_c_loo_mean_share": 0.0575
+    },
+    "S37_38": {
+      "model_a_share": 0.0493,
+      "model_b_share": 0.0703,
+      "model_c_loo_mean_share": 0.1028
+    },
+    "S38_39": {
+      "model_a_share": 0.0062,
+      "model_b_share": 0.0125,
+      "model_c_loo_mean_share": 0.0249
+    }
+  },
+  "model_summary": {
+    "model_a_mean_lat": -34.613,
+    "model_b_mean_lat": -34.545,
+    "model_c_loo_mean_lat": -34.622,
+    "top10_total_box_km2": 2284.5,
+    "top10_total_box_posterior_share": 0.1435,
+    "top10_overlap_model_a_vs_b": 7
+  },
+  "grief_sensitivities": {
+    "correlated_survival": {
+      "top10_overlap_with_model_b": 7,
+      "top1_lat": -34.6574,
+      "top1_lon": 93.5522,
+      "posterior_mean_lat": -34.452
+    },
+    "steep_threshold_10deg": {
+      "top10_overlap_with_model_b": 10,
+      "top1_lat": -34.6574,
+      "top1_lon": 93.5522,
+      "posterior_mean_lat": -34.595
+    },
+    "argo_shifted_minus_1p21deg": {
+      "top10_overlap_with_model_b": 8,
+      "top1_lat": -35.6024,
+      "top1_lon": 92.2865,
+      "posterior_mean_lat": -34.688
+    },
+    "armada_radius_3km": {
+      "top10_overlap_with_model_b": 10,
+      "top1_lat": -34.5223,
+      "top1_lon": 93.7721,
+      "posterior_mean_lat": -34.551
+    },
+    "armada_radius_8km": {
+      "top10_overlap_with_model_b": 10,
+      "top1_lat": -34.5223,
+      "top1_lon": 93.7721,
+      "posterior_mean_lat": -34.538
+    },
+    "flat_pod_ablation": {
+      "top10_overlap_with_model_b": 4,
+      "top1_lat": -32.8128,
+      "top1_lon": 95.6417,
+      "posterior_mean_lat": -34.537
+    }
+  },
+  "top10_targets": [
+    {
+      "rank": 1,
+      "target_id": "T01_S34_35",
+      "band": "S34_35",
+      "lat": -34.5223,
+      "lon": 93.7721,
+      "d_cross_nm": 10.8,
+      "cell_km2": 25.4,
+      "box_km2": 228.6,
+      "mean_depth_m": -4231.0,
+      "max_slope_deg": 42.5,
+      "mean_slope_deg": 13.2,
+      "mosaic_imaged_pct": 98.9,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.2829,
+      "cell_posterior_share": 0.00458,
+      "robust_posterior_share": 0.01861,
+      "loo_mean_cell_share": 0.00275,
+      "loo_stability": "3/5",
+      "loo_surviving_runs": [
+        "wa_beach",
+        "windage",
+        "barnacle"
+      ],
+      "in_model_a_top10": true,
+      "why_missed": "Steep escarpment (42.5\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 2,
+      "target_id": "T02_S34_35",
+      "band": "S34_35",
+      "lat": -34.6574,
+      "lon": 93.5522,
+      "d_cross_nm": 9.01,
+      "cell_km2": 24.3,
+      "box_km2": 225.2,
+      "mean_depth_m": -4320.0,
+      "max_slope_deg": 34.9,
+      "mean_slope_deg": 13.7,
+      "mosaic_imaged_pct": 98.3,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.2699,
+      "cell_posterior_share": 0.00452,
+      "robust_posterior_share": 0.01875,
+      "loo_mean_cell_share": 0.00277,
+      "loo_stability": "3/5",
+      "loo_surviving_runs": [
+        "wa_beach",
+        "windage",
+        "barnacle"
+      ],
+      "in_model_a_top10": true,
+      "why_missed": "Steep escarpment (34.9\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 3,
+      "target_id": "T03_S35_36",
+      "band": "S35_36",
+      "lat": -35.6024,
+      "lon": 92.2865,
+      "d_cross_nm": 8.11,
+      "cell_km2": 25.8,
+      "box_km2": 225.9,
+      "mean_depth_m": -4027.0,
+      "max_slope_deg": 34.1,
+      "mean_slope_deg": 12.1,
+      "mosaic_imaged_pct": 100.0,
+      "oi2018_covered_pct": 18.5,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.3934,
+      "cell_posterior_share": 0.00448,
+      "robust_posterior_share": 0.01863,
+      "loo_mean_cell_share": 0.00333,
+      "loo_stability": "3/5",
+      "loo_surviving_runs": [
+        "wa_beach",
+        "windage",
+        "barnacle"
+      ],
+      "in_model_a_top10": true,
+      "why_missed": "Steep escarpment (34.1\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 4,
+      "target_id": "T04_S34_35",
+      "band": "S34_35",
+      "lat": -34.7926,
+      "lon": 93.5522,
+      "d_cross_nm": 14.84,
+      "cell_km2": 25.3,
+      "box_km2": 227.9,
+      "mean_depth_m": -4379.0,
+      "max_slope_deg": 36.2,
+      "mean_slope_deg": 16.3,
+      "mosaic_imaged_pct": 99.4,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.4107,
+      "cell_posterior_share": 0.00311,
+      "robust_posterior_share": 0.01207,
+      "loo_mean_cell_share": 0.00202,
+      "loo_stability": "3/5",
+      "loo_surviving_runs": [
+        "wa_beach",
+        "windage",
+        "barnacle"
+      ],
+      "in_model_a_top10": true,
+      "why_missed": "Steep escarpment (36.2\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 5,
+      "target_id": "T05_S32_33",
+      "band": "S32_33",
+      "lat": -32.6328,
+      "lon": 95.9166,
+      "d_cross_nm": 10.15,
+      "cell_km2": 25.5,
+      "box_km2": 229.6,
+      "mean_depth_m": -4195.0,
+      "max_slope_deg": 39.0,
+      "mean_slope_deg": 16.5,
+      "mosaic_imaged_pct": 0.0,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.5375,
+      "cell_posterior_share": 0.003,
+      "robust_posterior_share": 0.0176,
+      "loo_mean_cell_share": 0.0028,
+      "loo_stability": "3/5",
+      "loo_surviving_runs": [
+        "bto_bfo",
+        "wa_beach",
+        "windage"
+      ],
+      "in_model_a_top10": false,
+      "why_missed": "Un-imaged in 5m mosaic (0% cov); Steep escarpment (39.0\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 6,
+      "target_id": "T06_S33_34",
+      "band": "S33_34",
+      "lat": -33.5776,
+      "lon": 94.8179,
+      "d_cross_nm": 7.99,
+      "cell_km2": 26.0,
+      "box_km2": 227.7,
+      "mean_depth_m": -4303.0,
+      "max_slope_deg": 39.5,
+      "mean_slope_deg": 9.3,
+      "mosaic_imaged_pct": 98.7,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.1826,
+      "cell_posterior_share": 0.0028,
+      "robust_posterior_share": 0.01053,
+      "loo_mean_cell_share": 0.00167,
+      "loo_stability": "2/5",
+      "loo_surviving_runs": [
+        "wa_beach",
+        "windage"
+      ],
+      "in_model_a_top10": true,
+      "why_missed": "Steep escarpment (39.5\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 7,
+      "target_id": "T07_S33_34",
+      "band": "S33_34",
+      "lat": -33.7575,
+      "lon": 94.598,
+      "d_cross_nm": 7.57,
+      "cell_km2": 25.9,
+      "box_km2": 227.2,
+      "mean_depth_m": -4372.0,
+      "max_slope_deg": 36.5,
+      "mean_slope_deg": 8.4,
+      "mosaic_imaged_pct": 99.7,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.1322,
+      "cell_posterior_share": 0.00233,
+      "robust_posterior_share": 0.01035,
+      "loo_mean_cell_share": 0.00135,
+      "loo_stability": "2/5",
+      "loo_surviving_runs": [
+        "wa_beach",
+        "windage"
+      ],
+      "in_model_a_top10": true,
+      "why_missed": "Steep escarpment (36.5\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 8,
+      "target_id": "T08_S35_36",
+      "band": "S35_36",
+      "lat": -35.2431,
+      "lon": 92.7814,
+      "d_cross_nm": 8.46,
+      "cell_km2": 24.9,
+      "box_km2": 226.9,
+      "mean_depth_m": -4131.0,
+      "max_slope_deg": 32.3,
+      "mean_slope_deg": 9.6,
+      "mosaic_imaged_pct": 100.0,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.173,
+      "cell_posterior_share": 0.00228,
+      "robust_posterior_share": 0.00829,
+      "loo_mean_cell_share": 0.00156,
+      "loo_stability": "3/5",
+      "loo_surviving_runs": [
+        "wa_beach",
+        "windage",
+        "barnacle"
+      ],
+      "in_model_a_top10": true,
+      "why_missed": "Steep escarpment (32.3\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 9,
+      "target_id": "T09_S32_33",
+      "band": "S32_33",
+      "lat": -32.7674,
+      "lon": 95.8067,
+      "d_cross_nm": 11.4,
+      "cell_km2": 26.5,
+      "box_km2": 232.4,
+      "mean_depth_m": -4471.0,
+      "max_slope_deg": 30.6,
+      "mean_slope_deg": 12.7,
+      "mosaic_imaged_pct": 0.0,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.3759,
+      "cell_posterior_share": 0.00219,
+      "robust_posterior_share": 0.01351,
+      "loo_mean_cell_share": 0.00187,
+      "loo_stability": "1/5",
+      "loo_surviving_runs": [
+        "bto_bfo"
+      ],
+      "in_model_a_top10": false,
+      "why_missed": "Un-imaged in 5m mosaic (0% cov); Steep escarpment (30.6\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    },
+    {
+      "rank": 10,
+      "target_id": "T10_S32_33",
+      "band": "S32_33",
+      "lat": -32.4972,
+      "lon": 95.9166,
+      "d_cross_nm": 4.74,
+      "cell_km2": 25.5,
+      "box_km2": 233.1,
+      "mean_depth_m": -3899.0,
+      "max_slope_deg": 30.9,
+      "mean_slope_deg": 13.1,
+      "mosaic_imaged_pct": 0.0,
+      "oi2018_covered_pct": 100.0,
+      "oi2526_cleared_pct": 0.0,
+      "survival_prob": 0.4098,
+      "cell_posterior_share": 0.00213,
+      "robust_posterior_share": 0.0152,
+      "loo_mean_cell_share": 0.00219,
+      "loo_stability": "1/5",
+      "loo_surviving_runs": [
+        "bto_bfo"
+      ],
+      "in_model_a_top10": false,
+      "why_missed": "Un-imaged in 5m mosaic (0% cov); Steep escarpment (30.9\u00b0 max slope -> sonar shadow); Not re-cleared by OI 2025-26"
+    }
+  ]
+}

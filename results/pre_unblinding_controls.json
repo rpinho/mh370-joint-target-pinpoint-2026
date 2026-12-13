@@ -1,0 +1,121 @@
+{
+  "seed": 20261213,
+  "total_trials": 4800,
+  "corridor_cells": 5669,
+  "corridor_total_area_km2": 135647.4,
+  "peak_rss_mib": 291.2,
+  "elapsed_sec": 146.9,
+  "regimes": {
+    "R1_S34_35_holes": {
+      "regime": "R1_S34_35_interior_holes",
+      "n_trials": 1200,
+      "pool_cells": 213,
+      "models": {
+        "model_a_gauss": {
+          "top10_recovery_rate": 0.7675,
+          "median_min_dist_km": 14.03,
+          "median_area_to_find_km2": 3416.5,
+          "median_efficiency_gain_vs_uniform": 19.85
+        },
+        "model_b_student_t": {
+          "top10_recovery_rate": 0.7675,
+          "median_min_dist_km": 14.1,
+          "median_area_to_find_km2": 3537.9,
+          "median_efficiency_gain_vs_uniform": 19.17
+        },
+        "ablation_flat_pod": {
+          "top10_recovery_rate": 0.7075,
+          "median_min_dist_km": 15.13,
+          "median_area_to_find_km2": 3954.3,
+          "median_efficiency_gain_vs_uniform": 17.15
+        }
+      }
+    },
+    "R2_steep_escarpments": {
+      "regime": "R2_steep_ge15_escarpments",
+      "n_trials": 1200,
+      "pool_cells": 1957,
+      "models": {
+        "model_a_gauss": {
+          "top10_recovery_rate": 0.795,
+          "median_min_dist_km": 11.21,
+          "median_area_to_find_km2": 3865.6,
+          "median_efficiency_gain_vs_uniform": 17.55
+        },
+        "model_b_student_t": {
+          "top10_recovery_rate": 0.8033,
+          "median_min_dist_km": 11.22,
+          "median_area_to_find_km2": 3948.9,
+          "median_efficiency_gain_vs_uniform": 17.18
+        },
+        "ablation_flat_pod": {
+          "top10_recovery_rate": 0.6783,
+          "median_min_dist_km": 15.75,
+          "median_area_to_find_km2": 5761.2,
+          "median_efficiency_gain_vs_uniform": 11.77
+        }
+      }
+    },
+    "R3_corrupted_observable": {
+      "regime": "R3_corrupted_observable_unsearched",
+      "n_trials": 1200,
+      "pool_cells": 611,
+      "models": {
+        "model_a_gauss": {
+          "top10_recovery_rate": 0.6708,
+          "median_min_dist_km": 9.99,
+          "median_area_to_find_km2": 1738.5,
+          "median_efficiency_gain_vs_uniform": 39.01
+        },
+        "model_b_student_t": {
+          "top10_recovery_rate": 0.7317,
+          "median_min_dist_km": 9.59,
+          "median_area_to_find_km2": 1475.9,
+          "median_efficiency_gain_vs_uniform": 45.95
+        },
+        "ablation_flat_pod": {
+          "top10_recovery_rate": 0.745,
+          "median_min_dist_km": 7.24,
+          "median_area_to_find_km2": 1399.3,
+          "median_efficiency_gain_vs_uniform": 48.47
+        }
+      }
+    },
+    "R4_scrambled_null": {
+      "regime": "R4_scrambled_null",
+      "n_trials": 1200,
+      "pool_cells": 5669,
+      "models": {
+        "model_a_gauss": {
+          "top10_recovery_rate": 0.0825,
+          "median_min_dist_km": 238.07,
+          "median_area_to_find_km2": 65931.1,
+          "median_efficiency_gain_vs_uniform": 1.03
+        },
+        "model_b_student_t": {
+          "top10_recovery_rate": 0.0833,
+          "median_min_dist_km": 229.12,
+          "median_area_to_find_km2": 66367.9,
+          "median_efficiency_gain_vs_uniform": 1.02
+        },
+        "ablation_flat_pod": {
+          "top10_recovery_rate": 0.0767,
+          "median_min_dist_km": 230.19,
+          "median_area_to_find_km2": 66493.4,
+          "median_efficiency_gain_vs_uniform": 1.02
+        }
+      }
+    }
+  },
+  "gates": {
+    "G1_S34_holes_eff_ge_5x": true,
+    "G1_S34_holes_rec_ge_50pct": true,
+    "G2_steep_rec_ge_40pct": true,
+    "G2_steep_beats_flat_pod_by_10pp": true,
+    "G3_student_t_beats_gaussian_corrupted_rec": true,
+    "G3_student_t_beats_gaussian_corrupted_dist": true,
+    "G4_scrambled_null_eff_le_2x": true,
+    "G5_peak_rss_lt_400_mib": true
+  },
+  "all_gates_passed": true
+}
